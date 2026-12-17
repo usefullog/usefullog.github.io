@@ -1,8 +1,10 @@
 ---
 title: "Five-step Engineering Process"
 date: 2025-07-21
+summary: "Five steps for rethinking an engineering process, from questioning requirements to deciding what to automate."
 cover:
    image: /images/joseph.jpg
+   alt: "A scene from Joseph, Oregon"
 tags: ["ideas","ai"]
 ---
 Photo taken in Joseph, Oregon, 2024

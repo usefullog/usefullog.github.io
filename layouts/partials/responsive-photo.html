@@ -1,0 +1,15 @@
+{{- $photo := .photo -}}
+{{- $sources := slice -}}
+{{- range slice 400 800 1200 1600 -}}
+  {{- if lt . $photo.Width -}}
+    {{- $variant := $photo.Resize (printf "%dx webp q82" .) -}}
+    {{- $sources = $sources | append (printf "%s %dw" $variant.RelPermalink .) -}}
+  {{- end -}}
+{{- end -}}
+{{- if le $photo.Width 1600 -}}
+  {{- $variant := $photo.Process "webp q82" -}}
+  {{- $sources = $sources | append (printf "%s %dw" $variant.RelPermalink $variant.Width) -}}
+{{- end -}}
+{{- $fallback := $photo.Resize (printf "%dx webp q82" (math.Min 800 $photo.Width | int)) -}}
+<img src="{{ $fallback.RelPermalink }}" srcset="{{ delimit $sources ", " }}" sizes="{{ .sizes }}"
+    width="{{ $photo.Width }}" height="{{ $photo.Height }}" alt="{{ .alt }}" loading="{{ .loading }}" decoding="async">

@@ -1,6 +1,7 @@
 ---
 title: "Camera"
 date: 2024-09-29
+summary: "I got my first real camera in 2024 - a camera with a detachable lens and adjustable aperture and shutter speed; it is a Sony a6700 mirrorless."
 cover:
     image: /images/wren.jpg
 tags: ["photography","wildlife","bird","water"]

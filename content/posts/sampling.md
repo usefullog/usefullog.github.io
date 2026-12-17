@@ -1,8 +1,10 @@
 ---
 title: "Sampling your world"
 date: 2025-08-23
+summary: "What we read, watch, and listen to shapes the world we see. A note on choosing that sample more deliberately."
 cover:
     image: /images/cargo.jpg
+    alt: "A view from the Tagus River in Lisbon"
 tags: ["ideas"]
 ---
 Lisbon on Tagus River, 2024

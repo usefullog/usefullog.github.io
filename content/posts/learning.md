@@ -1,6 +1,7 @@
 ---
 title: "Learning"
 date: 2025-07-12
+summary: "Three things I set out to learn this year: how Bitcoin works, where AI fits into my daily life, and how to make exercise a habit."
 cover:
     image: /images/jellyfish.jpg
 tags: ["ideas"]

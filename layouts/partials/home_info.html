@@ -1,0 +1,17 @@
+{{- with site.Params.homeInfoParams }}
+<section class="home-intro" aria-labelledby="home-title">
+    <div class="home-intro-copy">
+        <h1 id="home-title">{{ .Title | markdownify }}</h1>
+        <p>{{ .Content | markdownify }}</p>
+        <a class="home-button" href="{{ "posts/" | relURL }}">Browse all posts</a>
+    </div>
+    <figure class="home-intro-photo">
+        {{- with resources.Get "photos/cascade/diablo.jpg" }}
+        {{ partial "responsive-photo.html" (dict "photo" . "sizes" "(min-width: 1140px) 670px, (min-width: 740px) 58vw, calc(100vw - 40px)" "alt" "Turquoise Diablo Lake surrounded by forested mountains" "loading" "eager") }}
+        {{- end }}
+        <figcaption><a href="{{ "posts/cascade/" | relURL }}">Diablo Lake, North Cascades</a></figcaption>
+    </figure>
+</section>
+
+<h2 class="home-latest">Latest posts</h2>
+{{- end }}

@@ -10,15 +10,14 @@ defaultContentLanguage = "en"
 copyright = "by usefullog.com - all copyright reserved"
 # copyright = "Some copyright notice - [my license](https://example.com/license)"
 
+summaryLength = 30
+
 [pagination]
     pagerSize = 5  # number of articles per page in the index
 
-summaryLength = 30  # number of words for article summaries
-
-
 [params]
     author = "usefullog"  # Your name/handle
-    description = "Here are a bunch of logs. Some are useful. Some are useless..."  # this will be added as metadata
+    description = "Photo journals from the road, plus notes on cameras, computers, and things I’m learning."  # this will be added as metadata
     ShowReadingTime = false
     ShowShareButtons = false
     ShowPostNavLinks = true
@@ -26,7 +25,7 @@ summaryLength = 30  # number of words for article summaries
     ShowCodeCopyButtons = true
     defaultTheme = "auto"  # or "dark"/"light"
     profileModeEnabled = false  # Nice intro/homepage with your bio/photo
-    homeInfoParams = { Title = "Useful Log", Content = "Here are a bunch of logs. Some are useful. Some are useless..." }
+    homeInfoParams = { Title = "Useful Log", Content = "Photo journals from the road, plus notes on cameras, computers, and things I’m learning." }
 
 
     # For social icons (add your X handle)
@@ -39,7 +38,7 @@ summaryLength = 30  # number of words for article summaries
     fuseOpts = ""  # Enables Fuse.js search
 
 [params.label]
-    text = "usefullog.com"
+    text = "Useful Log"
     icon = "/apple-touch-icon.png"
     iconHeight = 32
 
@@ -72,3 +71,12 @@ summaryLength = 30  # number of words for article summaries
   
 
 
+
+# Make the existing photos available to Hugo's image pipeline while retaining their URLs.
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+
+[[module.mounts]]
+  source = "static"
+  target = "assets/photos"
