@@ -35,6 +35,11 @@ a:focus-visible, button:focus-visible {
     outline-offset: 4px;
 }
 
+/* Scale the HTML height with the width when the theme constrains a photo. */
+.post-content img {
+    height: auto;
+}
+
 .home-feed {
     max-width: 1140px;
     display: grid;
